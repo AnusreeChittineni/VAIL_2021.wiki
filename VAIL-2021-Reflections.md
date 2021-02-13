@@ -32,7 +32,8 @@ To assist teachers with analyzing individual student engagement with different l
 
 **The Data -**
 Although you would want to collect data specific to the students you are working with, in most cases you will be collecting data of students making various expressions of emotions. This dataset include images of diverse people expressing 7 different emotions that can all be used to assess engagement levels.
-</n>https://www.kaggle.com/aadityasinghal/facial-expression-dataset 
+</n>
+https://www.kaggle.com/aadityasinghal/facial-expression-dataset 
 
 <div align="center"> *** </div>
 
