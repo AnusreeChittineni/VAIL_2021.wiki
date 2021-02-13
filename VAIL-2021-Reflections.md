@@ -24,13 +24,13 @@ Through this program I hope to learn more about the various machine learning lib
 
 ### Day 4 (02/11/21):
 
-The Problem - 
+**The Problem -** 
 In the time that I have spent as a high school student, I have come to appreciate the diverse talents and abilities of my fellow classmates within the classroom. But as I reflect on the many classes I have taken and various teachers that I've had, I now realize that different students thrived during different lessons. And there were times where I had classes where some of the students in my class enjoyed a particular teaching method, other students enjoyed another method, and the rest might've enjoyed something else. As a student, it is easy for me to pick up on these nuances because I have spent the last 10 years learning alongside the same peers. But for teachers who meet new students every trimester and teach 5 different classes, they don't have the time to invest in getting to know each individual student. Class sizes in public schools have been increasing in recent years. On average, high school classes have around 21 students with only one teacher. In addition, those students have varying learning styles making it difficult for the teacher to tailor lessons to each individual student. Lack of proper engagement with lessons and teaching methods can stifle the potential of a student.  
 
-The Solution -
+**The Solution -**
 To assist teachers with analyzing individual student engagement with different lessons and teaching methods, we can use computer vision to assess the facial expressions and emotions of each student. Using a camera to collect data, that data can be put through a convolutional neural network that can assess the image by breaking it into small squares of pixels and analyzing those groups to see if the student's expression is that of engagement or boredom. By using a CNN, the processing occurs faster and it lowers the risk of overfitting. CNN's can allow for generalization of what facial structure should look like when expressing a certain level of engagement. In addition using a CNN means we can make it a recurrent neural network, so that it learns off of previous data.
 
-The Data -
+**The Data -**
 Although you would want to collect data specific to the students you are working with, in most cases you will be collecting data of students making various expressions of emotions. This dataset include images of diverse people expressing 7 different emotions that can all be used to assess engagement levels.
 </n>https://www.kaggle.com/aadityasinghal/facial-expression-dataset 
 
