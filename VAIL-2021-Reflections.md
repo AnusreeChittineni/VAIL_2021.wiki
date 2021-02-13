@@ -19,3 +19,17 @@ Through this program I hope to learn more about the various machine learning lib
 1. A tensor is the mathematical representation of a physical entity that may be characterized by **magnitude** and **multiple directions**. It is also a type of data structure. They can be represented by an array of numbers. They are commonly referred to as multidimensional arrays. Tensors are assigned ranks based on how many dimensions the tensor represents. Since tensors are multi-dimensional, they are very useful in ML. ML usually involves multi-dimensional data that can be hard to code and visual, but with tensors it becomes easier to do so.
 
 2. I noticed that you must define the loss function before training the model. This is because the loss must be calculated prior to the execution of the optimizer since the optimizer is seeking to minimize loss. I also noticed that when calculating the loss value, it is computing mean loss across the dimensions of a tensor.
+
+<div align="center"> *** </div>
+
+### Day 4 (02/11/21):
+
+
+
+<div align="center"> *** </div>
+
+### Day 5 (02/12/21):
+
+
+
+<div align="center"> *** </div>
