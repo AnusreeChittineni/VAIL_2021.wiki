@@ -8,9 +8,13 @@ Through this program I hope to learn more about the various machine learning lib
 
 ### Day 2 (02/09/21):
 
-1. Supervised and unsupervised learning differ in that supervised learning algorithms are trained using pre-labeled data while unsupervised learning algorithms train by assessing patterns and relationships in the training data. For example, a supervised learning algorithm would be if you give a model a set of images that are labelled as cat or dog, and then, after training it on those images, you ask it to predict if an image is a cat or dog. Unsupervised machine learning would be if you ask an algorithm to determine friend groups based on social media pictures. Supervised learning usually involves an algorithm that has to predict a value of 1 or 0, but nothing in between. Unsupervised learning can predict values on a spectrum and tell you the likelihood of something having some value.
+1. What is the difference between supervised and unsupervised learning?
 
-2. The statement "Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries." is false because Scikit-Learn cannot visual data. Scikit-Learn is focused on machine learning, in other words data modelling. That means that it does not concern itself with loading, handling, manipulating, or visualizing data. In order to do any of those things, you will need to utilize libraries such as NumPy and Pandas.
+Supervised and unsupervised learning differ in that supervised learning algorithms are trained using pre-labeled data while unsupervised learning algorithms train by assessing patterns and relationships in the training data. For example, a supervised learning algorithm would be if you give a model a set of images that are labelled as cat or dog, and then, after training it on those images, you ask it to predict if an image is a cat or dog. Unsupervised machine learning would be if you ask an algorithm to determine friend groups based on social media pictures. Supervised learning usually involves an algorithm that has to predict a value of 1 or 0, but nothing in between. Unsupervised learning can predict values on a spectrum and tell you the likelihood of something having some value.
+
+2. Describe why the following statement is FALSE: Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries.
+
+The statement "Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries." is false because Scikit-Learn cannot visual data. Scikit-Learn is focused on machine learning, in other words data modelling. That means that it does not concern itself with loading, handling, manipulating, or visualizing data. In order to do any of those things, you will need to utilize libraries such as NumPy and Pandas.
 
 Code: [Intro_to_Scikit_Learn.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Intro_to_Scikit_Learn.ipynb)
 
@@ -18,9 +22,13 @@ Code: [Intro_to_Scikit_Learn.ipynb](https://github.com/AnusreeChittineni/VAIL_20
 
 ### Day 3 (02/10/21):
 
-1. A tensor is the mathematical representation of a physical entity that may be characterized by **magnitude** and **multiple directions**. It is also a type of data structure. They can be represented by an array of numbers. They are commonly referred to as multidimensional arrays. Tensors are assigned ranks based on how many dimensions the tensor represents. Since tensors are multi-dimensional, they are very useful in ML. ML usually involves multi-dimensional data that can be hard to code and visual, but with tensors it becomes easier to do so.
+1. What are “Tensors” and what are they used for in Machine Learning?
 
-2. I noticed that you must define the loss function before training the model. This is because the loss must be calculated prior to the execution of the optimizer since the optimizer is seeking to minimize loss. I also noticed that when calculating the loss value, it is computing mean loss across the dimensions of a tensor.
+A tensor is the mathematical representation of a physical entity that may be characterized by **magnitude** and **multiple directions**. It is also a type of data structure. They can be represented by an array of numbers. They are commonly referred to as multidimensional arrays. Tensors are assigned ranks based on how many dimensions the tensor represents. Since tensors are multi-dimensional, they are very useful in ML. ML usually involves multi-dimensional data that can be hard to code and visual, but with tensors it becomes easier to do so.
+
+2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial?
+
+I noticed that you must define the loss function before training the model. This is because the loss must be calculated prior to the execution of the optimizer since the optimizer is seeking to minimize loss. I also noticed that when calculating the loss value, it is computing mean loss across the dimensions of a tensor.
 
 Code: [tensorflow_tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/tensorflow_tutorial.ipynb)
 
@@ -56,3 +64,13 @@ Code: [Convolutional_Neural_Network_(CNN)_Tutorial.ipynb](https://github.com/Anu
 <div align="center"> *** </div>
 
 ### Day 9 (02/16/21):
+
+1. How do you think Machine Learning or AI concepts were utilized in the design of this game?
+
+I think ML concepts were used in the collection of data. The game stored the decisions we made about each person we hired and rejected. It then used that data and combined it with the data from a larger tech company. It did this because the model will not train properly if it only uses the few data it collected from me. The newly created dataset was used to train an ML algorithm that automatically classified CVs. The issue with this method of training is the biases I had when making decisions on who to hire is now reflected in the ML algorithm. The game was designed to purposely have less successful blue candidates for us to choose from. That means our data is skewed so that it seems we prefer orange candidates. The model notices this and uses that information to make decisions on its own even if the blue candidates might be highly qualified. The game utilizes intentional algorithmic bias to teach us that if we don't take precautionary actions, we may unintentionally implement our personal biases into the data.
+
+2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.
+
+Skin cancer detection algorithms have been shown to be biased towards lighter skin tones. This is because the majority of training data used for the models are images of skin lesions on lighter skinned people. Very few images of darker skin tones are used to train these models. As a result, the algorithm is more successful at accurately diagnosing lighter skinned patients as opposed to those with darker skin. A simple solution to this problem would be to expand the training data to include darker skin tones. They may also need to add more features of the skin lesion to evaluate because it may be harder to make conclusions based solely on color when analyzing lesions on darker skin tones. I chose this biased model because I believe as the medical field advances, and begins to integrate more technology to aid in preliminary diagnosis, it is important to ensure that this technology is equally accessible and beneficial to everyone. If the algorithm is not displaying the same level of accuracy for all skin tones then it is only useful for those that it can accurately predict, thus making it essentially inaccessible to others.
+
+<div align="center"> *** </div>
