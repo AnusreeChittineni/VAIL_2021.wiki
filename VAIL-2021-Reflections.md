@@ -49,3 +49,6 @@ Today I learned about how confusion matrices can be used to better evaluate the 
 
 Code: [Convolutional_Neural_Network_(CNN)_Tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Convolutional_Neural_Network_(CNN)_Tutorial.ipynb)
 
+<div align="center"> *** </div>
+
+### Day 9 (02/16/21):
