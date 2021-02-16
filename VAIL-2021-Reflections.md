@@ -12,6 +12,8 @@ Through this program I hope to learn more about the various machine learning lib
 
 2. The statement "Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries." is false because Scikit-Learn cannot visual data. Scikit-Learn is focused on machine learning, in other words data modelling. That means that it does not concern itself with loading, handling, manipulating, or visualizing data. In order to do any of those things, you will need to utilize libraries such as NumPy and Pandas.
 
+Code: [Intro_to_Scikit_Learn.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Intro_to_Scikit_Learn.ipynb)
+
 <div align="center"> *** </div>
 
 ### Day 3 (02/10/21):
@@ -19,6 +21,8 @@ Through this program I hope to learn more about the various machine learning lib
 1. A tensor is the mathematical representation of a physical entity that may be characterized by **magnitude** and **multiple directions**. It is also a type of data structure. They can be represented by an array of numbers. They are commonly referred to as multidimensional arrays. Tensors are assigned ranks based on how many dimensions the tensor represents. Since tensors are multi-dimensional, they are very useful in ML. ML usually involves multi-dimensional data that can be hard to code and visual, but with tensors it becomes easier to do so.
 
 2. I noticed that you must define the loss function before training the model. This is because the loss must be calculated prior to the execution of the optimizer since the optimizer is seeking to minimize loss. I also noticed that when calculating the loss value, it is computing mean loss across the dimensions of a tensor.
+
+Code: [tensorflow_tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/tensorflow_tutorial.ipynb)
 
 <div align="center"> *** </div>
 
@@ -39,7 +43,7 @@ https://www.kaggle.com/aadityasinghal/facial-expression-dataset
 
 ### Day 5 (02/12/21):
 
-
+Code: [Sarcasm_detection.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Sarcasm_detection.ipynb)
 
 <div align="center"> *** </div>
 
