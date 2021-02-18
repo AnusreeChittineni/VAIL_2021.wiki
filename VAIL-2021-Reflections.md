@@ -77,9 +77,9 @@ Skin cancer detection algorithms have been shown to be biased towards lighter sk
 
 ### Day 10 (02/17/21):
 
-Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. Discuss layers and their role, and applications of each of the two types of architectures.
+**Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. Discuss layers and their role, and applications of each of the two types of architectures.**
 
-
+Fully connected neural networks are the classic neural network architecture, in which all neurons connect to all neurons in the next layer. CNNs are special neural networks that enable deep learning for computer vision. They are especially used for image recognition. The classic neural network architecture was found to be inefficient for computer vision tasks because images represent a large input for a neural network since they have thousands of pixels and up to 3 color channels. In a classic fully connected network, this requires a huge number of connections and network parameters. CNNs leverage the fact that an image is composed of smaller details, or features, and creates a mechanism for analyzing each feature in isolation, which informs a decision about the image as a whole. A Fully Connected layer is a part of a CNN, but it differs from a fully connected neural network. The fully connected layer drives the final classification decision by taking the output of the convolution/pooling layers and predicting the best label to describe the CNN input. The first layer in a CNN is usually the convolutional layer. This layer scans the image in groups to create a feature map that predicts the class to which each feature belongs. Following that comes the pooling layer which is used to downsample the feature data so it only keeps the important information. Afterwards, the data is flattened through a fully connected input layer which converts the previous feature data into a vector data structure. The output of this layer is passed into the first fully connected layer, which acts like a layer in a fully connected nn. 
 
 <div align="center"> *** </div>
 
