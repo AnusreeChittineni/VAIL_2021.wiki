@@ -74,3 +74,12 @@ I think ML concepts were used in the collection of data. The game stored the dec
 Skin cancer detection algorithms have been shown to be biased towards lighter skin tones. This is because the majority of training data used for the models are images of skin lesions on lighter skinned people. Very few images of darker skin tones are used to train these models. As a result, the algorithm is more successful at accurately diagnosing lighter skinned patients as opposed to those with darker skin. A simple solution to this problem would be to expand the training data to include darker skin tones. They may also need to add more features of the skin lesion to evaluate because it may be harder to make conclusions based solely on color when analyzing lesions on darker skin tones. I chose this biased model because I believe as the medical field advances, and begins to integrate more technology to aid in preliminary diagnosis, it is important to ensure that this technology is equally accessible and beneficial to everyone. If the algorithm is not displaying the same level of accuracy for all skin tones then it is only useful for those that it can accurately predict, thus making it essentially inaccessible to others.
 
 <div align="center"> *** </div>
+
+### Day 10 (02/17/21):
+
+Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. Discuss layers and their role, and applications of each of the two types of architectures.
+
+
+
+<div align="center"> *** </div>
+
