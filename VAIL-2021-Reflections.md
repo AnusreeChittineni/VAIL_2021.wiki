@@ -85,7 +85,7 @@ Fully connected neural networks are the classic neural network architecture, in 
 
 ### Day 11 (02/18/21):
 
-Today, I worked through a tutorial that explored the effects of depth and layer width on a model's performance. I also developed a CNN for classifying MNIST datasets. I played around with different variations of the model to determine which model architecture produced the best results. I learned how when building a neural network model, you should mess around with variations in depth, layer width, and overall model architecture to see which combination produces the most accurate predictions.
+Today, I worked through a tutorial that explored the effects of depth and layer width on a model's performance. I also developed a CNN for classifying MNIST datasets. I played around with different variations of the model to determine which model architecture produced the best results. I learned how when building a neural network model, you should mess around with variations in depth, layer width, and overall model architecture to see which combination produces the most accurate predictions. I wonder how you know you've found the best combination. Is that just a decision you come to on your own after trying a certain amount of combinations with little improvements being seen?
 
 Code: [MNIST_Diff_NN.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/MNIST_Diff_NN.ipynb), [MNIST_CNN_Model.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/MNIST_CNN_Model.ipynb)
 
