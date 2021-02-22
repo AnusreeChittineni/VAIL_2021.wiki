@@ -90,3 +90,9 @@ Today, I worked through a tutorial that explored the effects of depth and layer 
 Code: [MNIST_Diff_NN.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/MNIST_Diff_NN.ipynb), [MNIST_CNN_Model.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/MNIST_CNN_Model.ipynb)
 
 <div align="center"> *** </div>
+
+### Day 12 (02/19/21):
+
+I did more practice with Image Classification. This time I developed a CNN to classify images as dog or cat. I learned more about data preprocessing methods, such as data prefetching and data augmentation which is used to expand small datasets so there is more varied images to train off of. Google Colab took a long time to run each training epoch, so I reduced the number of epochs to 5. Even after doing this, training still took about 2:30 mins per epoch due to the large image size of the inputs. When I have time I would like to go and train other variations and combinations of parameters and layer architecture to see if I can find one that performs better.
+
+Code: [Cats vs Dogs Image Classifier](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Cats_vs_Dogs_ImgClassifier.ipynb)  
