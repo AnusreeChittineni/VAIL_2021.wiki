@@ -96,3 +96,11 @@ Code: [MNIST_Diff_NN.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/
 I did more practice with Image Classification. This time I developed a CNN to classify images as dog or cat. I learned more about data preprocessing methods, such as data prefetching and data augmentation which is used to expand small datasets so there is more varied images to train off of. Google Colab took a long time to run each training epoch, so I reduced the number of epochs to 5. Even after doing this, training still took about 2:30 mins per epoch due to the large image size of the inputs. When I have time I would like to go and train other variations and combinations of parameters and layer architecture to see if I can find one that performs better.
 
 Code: [Cats vs Dogs Image Classifier](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Cats_vs_Dogs_ImgClassifier.ipynb)  
+
+<div align="center"> *** </div>
+
+### Day 15 (02/22/21):
+
+I learned more about data augmentation for image classification models by building a gender classification CNN model. I also now have a better understanding of the purpose of KFold validation. I think there was something wrong with the graphs that were plotted to visualize loss trends. I believe Jason mentioned something about also having a problem, but for him it resolved itself. I will try again later to see if the graphs will plot correctly.
+
+Code: [Gender Classification Model](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Gender_Classification_Model.ipynb)
