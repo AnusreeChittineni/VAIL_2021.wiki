@@ -104,3 +104,10 @@ Code: [Cats vs Dogs Image Classifier](https://github.com/AnusreeChittineni/VAIL_
 I learned more about data augmentation for image classification models by building a gender classification CNN model. I also now have a better understanding of the purpose of KFold validation. I think there was something wrong with the graphs that were plotted to visualize loss trends. I believe Jason mentioned something about also having a problem, but for him it resolved itself. I will try again later to see if the graphs will plot correctly.
 
 Code: [Gender Classification Model](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Gender_Classification_Model.ipynb)
+
+<div align="center"> *** </div>
+
+### Day 16 (02/23/21):
+
+**Write a reflection piece on the advantages of the Rectified Linear activation function, along with one use case.**
+
