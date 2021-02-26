@@ -117,5 +117,7 @@ The rectified linear activation function (ReLU) is the most common function used
 
 ### Day 17 (02/24/21):
 
+I learned about loss functions and their purpose in the model. I had been using them in previous models and had a general understanding of their purpose. I now know the difference between the various loss functions and when to use which one. The code itself was very easy to write and understand because it is very similar to previous models I have built. The models also trained faster because this was not an image classifier, so that was nice. The major thing I learned today was about regularization techniques and how it helps to reduce over-fitting. My code follows the tutorial closely except I imported the functions from tensorflow, rather than keras. 
 
+Code: [House_Prices_CNN_Model.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/House_Prices_CNN_Model.ipynb), [House_Prices_CNN_Model_Regularization_.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/House_Prices_CNN_Model_Regularization_.ipynb)
 
