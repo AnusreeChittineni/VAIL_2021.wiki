@@ -113,5 +113,9 @@ Code: [Gender Classification Model](https://github.com/AnusreeChittineni/VAIL_20
 
 The rectified linear activation function (ReLU) is the most common function used for hidden layers. People opt to use this function because it is simple to implement and effective at overcoming the limitations presented by other activation functions. Most importantly, it is less susceptible to vanishing gradients which prevent deep models from being trained. The vanishing gradient describes the situation where a deep multilayer feed-forward network or a recurrent neural network is unable to propagate useful gradient information from the output end of the model back to the layers near the input end of the model. When using the ReLU activation function, it is good to use a "He Normal" or "He Uniform" weight initialization and normalize data prior to training. ReLU will output the input directly if it is positive, otherwise, it will output zero. ReLU is commonly used as the activation function of choice for CNNs. If you were making a ML algorithm to classify dog and cat images, then you would use ReLU as the activation function for your NN's hidden layers.  
 
-   
+<div align="center"> *** </div>
+
+### Day 17 (02/24/21):
+
+
 
