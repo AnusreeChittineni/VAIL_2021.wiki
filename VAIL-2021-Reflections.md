@@ -128,3 +128,11 @@ Code: [House_Prices_CNN_Model.ipynb](https://github.com/AnusreeChittineni/VAIL_2
 I learned more about overfitting and how to mitigate it through regularization. I also learned which regularization methods work for which kinds of models. In the tutorial, they concluded dropout layers would be the best method of regularization, but I found that L2 Regularization worked better in some cases. Also, I went back to the Day 17 House Prices CNN Model and tested it using Mean Squared Error as the loss function. I saw that training loss was significantly reduced in comparison to using binary crossentropy.
 
 Code: [Airline_Sentiment_Model](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Airline_Sentiment_Model.ipynb), [House_Prices_CNN_Model_MSE](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/House_Prices_CNN_Model_MSE.ipynb)
+
+<div align="center"> *** </div>
+
+### Day 19 (02/26/21):
+
+I am still a little confuse on what exactly a Variational autoencoder (VAE) does. 
+
+Code: [Upsampling_Transpose_Tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Upsampling_Transpose_Tutorial.ipynb), [Autoencoders_Tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Autoencoders_Tutorial.ipynb)
