@@ -139,6 +139,8 @@ Update (03/02/21): I resolved the bugs in the VAE code. I also have a better und
 
 Code: [Upsampling_Transpose_Tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Upsampling_Transpose_Tutorial.ipynb), [Autoencoders_Tutorial.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Autoencoders_Tutorial.ipynb)
 
+<div align="center"> *** </div>
+
 ### Day 22 (03/01/21):
 
 Due to the open-endedness of today's curriculum, I decided to explore Named Entity Recognition a little more. During the talk on Tuesday (03/02), the speaker talked about how Snap uses NER to extract information from Snap messages and stories. I wanted to see how that worked in action, so I used a dataset of Amazon reviews and the Flair open source NLP library to add entities to the reviews. Although Amazon reviews are not the most likely application for this technique of information extraction, it was useful in helping me wrap my mind around exactly how NER works. In addition, the dataset I used was from Hugging Face, so I also was able to learn how to import and use a dataset from their library.  
@@ -147,3 +149,13 @@ Due to the open-endedness of today's curriculum, I decided to explore Named Enti
 Big NLP models can have significant societal impacts, but with big power comes big responsibility. There is a reason the full GPT-2 model is not publicly available for usage. While these models can assist with writing, international communication, and speech recognition they also have a flip side where they can be used to create fake news articles, abusive/offensive content, and even impersonate people. Take Microsoft's Tay for example, within a day of launching the bot had become corrupted with bias and toxicity. Tay was trained using the online conversations it had with the public. That means it was constantly being fed new data to use as training data. GPT-3, the latest version of GPT, is said to have learned from the Tay affair, but seeing as how most of its data comes from online sources there is no way to guarantee the elimination of inherent bias in the texts. This issue of inherent bias makes it very risky to use big NLP models, but many AI researchers are working on finding a solution.  
 
 Code: [Named_Entity_Recognition_NLP_project.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Named_Entity_Recognition_NLP_project.ipynb)
+
+<div align="center"> *** </div>
+
+### Day 23 (03/02/21):
+
+Today I learned how to implement a basic emotion recognition model using tensorflow and opencv. This was a great opportunity to learn more about the opencv library and its capabilities. By directly uploading the files into the colab session rather than loading the data from drive, I was able to reduce the training time to approximately 20 secs per epoch. But I encountered issues when trying to run the program with my laptop's webcam. I was unable to resolve those issues, so I instead used stock images for testing the emotion detection and it worked as intended. My model seemed to struggle identifying neutral or subtle emotions but that could be a result of me reducing the number of epochs from 25 to 15.
+
+Code: [Emotion_Detection_OpenCV.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Emotion_Detection_OpenCV.ipynb)
+
+<div align="center"> *** </div>
