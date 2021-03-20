@@ -159,3 +159,11 @@ Today I learned how to implement a basic emotion recognition model using tensorf
 Code: [Emotion_Detection_OpenCV.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Emotion_Detection_OpenCV.ipynb)
 
 <div align="center"> *** </div>
+
+### Day 24 (03/03/21):
+
+Today I learned how to use a model to recognize emotion in speech. It would be interesting to see how we could potentially incorporate this into DriveAID.
+
+Code: [Speech_Emotion_Analyzer.ipynb](https://github.com/AnusreeChittineni/VAIL_2021/blob/main/Speech_Emotion_Analyzer.ipynb)
+
+
